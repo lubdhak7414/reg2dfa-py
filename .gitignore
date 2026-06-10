@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+
+
+# Old files
+asda.ipynb
+check1.py
+asdasdsa.py
+regextodfa.py
+
+
+
+
