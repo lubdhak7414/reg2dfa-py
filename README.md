@@ -49,7 +49,7 @@ The notebook prints every intermediate table (node properties, followpos, transi
 
 ## Validation
 
-Cell 6 runs an exhaustive test: it generates every string up to length 8 over {a, b, c}, feeds each one to both the DFA and Python's regex engine, and checks they agree. For the default regex, that's ~9800 strings with 0 mismatches.
+The last cell runs an exhaustive test: it generates every string up to length 8 over the regex's alphabet, feeds each one to both the DFA and Python's regex engine, and checks they agree.
 
 ## Project structure
 

@@ -1,14 +1,15 @@
+# Jupyter
+.ipynb_checkpoints/
+
 # Python
 __pycache__/
 *.pyc
 
 
-# Old files
 asda.ipynb
+regextodfa.py
 check1.py
 asdasdsa.py
-regextodfa.py
 
-
-
-
+# Project
+.pi/
